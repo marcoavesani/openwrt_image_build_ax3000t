@@ -44,7 +44,6 @@ luci-app-ddns
 ddns-scripts-services
 
 # --- Security ---
-luci-app-banip
 
 # --- Monitoring ---
 luci-app-statistics
