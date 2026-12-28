@@ -42,6 +42,8 @@ qrencode
 openvpn-easy-rsa
 luci-app-ddns
 ddns-scripts-services
+luci-app-tailscale-community  # pulls in tailscale, kmod-tun and ip-full
+
 
 # --- Security ---
 
